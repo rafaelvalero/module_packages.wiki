@@ -37,7 +37,7 @@ https://github.com/rafaelvalero/module_packages/blob/master/file_example_package
 
 
 #Further Thoughts  <a name="Further_Thoughts"></a>
-1. The role of __init__, self ...
+1. The role of `__init__`, `__self__` ...
 
 # References <a name="References"></a>
 ## Websites
