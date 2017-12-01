@@ -1,5 +1,5 @@
 
-# ## # **Creation of modules and packages**
+# **Creation of modules and packages**
 
 # Table of contents
 1. [Introduction](# Introduction)
