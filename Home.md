@@ -16,8 +16,7 @@ A module is a single file (or files) that are imported under one import and used
 `import my_module`
 A package is a collection of modules in directories that give a package hierarchy.
 `from my_package.timing.danger.internets import function_of_love`
-Documentation for modules
-Introduction to packages
+
  
  
 ### Take away
@@ -27,9 +26,9 @@ Packages are a way of structuring Python's module namespace by using "dotted mod
 
 ##References
 * https://stackoverflow.com/questions/7948494/whats-the-difference-between-a-python-module-and-a-python-package
-#References
-##Websites
+# References
+## Websites
 * With examples and learning by doing: https://www.learnpython.org/en/Modules_and_Packages
 
 
-##Videos tutorials
+## Videos tutorials
