@@ -4,8 +4,9 @@
 # Table of contents
 1. [Introduction](#introduction)
 2. [Difference between module and packages](#Difference_between_module_and_packages)
-    1. [Take away](###Take away)
-3. [References](# References)
+    1. [Take away](#take_away)
+2. [Further Thoughts](#Further_Thoughts)
+3. [References](#References)
 
 # Introduction <a name="introduction"></a>
 How to distinguis between modules and packages in Python, largely base on https://www.youtube.com/watch?v=aJeb1j_dlOA&t=185s.
@@ -19,7 +20,7 @@ A package is a collection of modules in directories that give a package hierarch
 
  
  
-### Take away
+### Take away <a name="take_away"></a>
 Packages are a way of structuring Python’s module namespace by using “dotted module names”. For example, the module name A.B designates a submodule named B in a package named A
 Packages are a way of structuring Python's module namespace by using "dotted module names". For example, the module name ‘A.B’ designates a submodule named ‘B’ in a package named ‘A’. Just like the use of modules saves the authors of different modules from having to worry about each other's global variable names, the use of dotted module names saves the authors of multi-module packages like NumPy or the Python Imaging Library from having to worry about each other's module names.
 
@@ -27,13 +28,18 @@ Packages are a way of structuring Python's module namespace by using "dotted mod
 see https://github.com/rafaelvalero/module_packages/blob/master/file_example.py 
 
 
-# Example in module 
+# Example of module 
 see https://github.com/rafaelvalero/module_packages/blob/master/file_example_module.py
-# Example in package
+# Example of package
 https://github.com/rafaelvalero/module_packages/blob/master/file_example_package.py 
 ## References
 * https://stackoverflow.com/questions/7948494/whats-the-difference-between-a-python-module-and-a-python-package
-# References
+
+
+#Further Thoughts  <a name="Further_Thoughts"></a>
+1. The role of __init__, self ...
+
+# References <a name="References"></a>
 ## Websites
 * With examples and learning by doing: https://www.learnpython.org/en/Modules_and_Packages
 
