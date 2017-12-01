@@ -3,14 +3,15 @@
 
 # Table of contents
 1. [Introduction](#introduction)
-2. [Difference between module and packages](## Difference between module and packages)
+2. [Difference between module and packages](#Difference between module and packages)
     1. [Take away](###Take away)
 3. [References](# References)
 
 # Introduction <a name="introduction"></a>
 How to distinguis between modules and packages in Python, largely base on https://www.youtube.com/watch?v=aJeb1j_dlOA&t=185s.
 
-## Difference between module and packages
+## Difference between module and packages <a name="Difference between module and packages"></a>
+
 A module is a single file (or files) that are imported under one import and used. e.g.
 `import my_module`
 A package is a collection of modules in directories that give a package hierarchy.
