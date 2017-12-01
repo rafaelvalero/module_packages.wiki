@@ -8,7 +8,7 @@
 3. [References](# References)
 
 # Introduction
-How to distinguis between modules and packages, largely base on https://www.youtube.com/watch?v=aJeb1j_dlOA&t=185s.
+How to distinguis between modules and packages in Python, largely base on https://www.youtube.com/watch?v=aJeb1j_dlOA&t=185s.
 
 ## Difference between module and packages
 A module is a single file (or files) that are imported under one import and used. e.g.
